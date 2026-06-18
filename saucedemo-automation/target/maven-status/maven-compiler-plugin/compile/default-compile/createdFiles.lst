@@ -1,0 +1,3 @@
+com\mynewterm\pages\LoginPage.class
+com\mynewterm\utils\LoginDataDto.class
+com\mynewterm\pages\HamburgerPage.class
