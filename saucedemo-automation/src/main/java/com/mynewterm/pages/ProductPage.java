@@ -21,7 +21,7 @@ public class ProductPage {
     private By allAddToCartBtns = By.xpath("//button[text()='Add to cart']");
     private By allRemoveFromCartButton = By.xpath("//button[text()='Remove']");
     private By cartBadge = By.className("shopping_cart_badge");
-    private By cartLink = By.className("shopping_cart_link");
+    private By cartIcon = By.className("shopping_cart_link");
     private By allProductContainers = By.className("inventory_item");
     private By productSortDropdown = By.className("product_sort_container");
     private By addToCartButton = By.id("add-to-cart-sauce-labs-backpack");
@@ -119,6 +119,11 @@ public class ProductPage {
             } catch (Exception e) {
                 return "0"; // Return "0" if the cart badge is not visible
             }
+        }
+        // method to click the cart icon to navigate to the cart page
+        public void clickCartIcon() {
+            WebElement cartIconElement = wait.until(ExpectedConditions.elementToBeClickable(cartIcon));
+            cartIconElement.click();
         }
     
 }

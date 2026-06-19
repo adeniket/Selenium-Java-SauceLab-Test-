@@ -20,6 +20,8 @@ public class CartPage {
     private By checkoutButton = By.id("checkout");
     private By continueShoppingButton = By.id("continue-shopping");
     private By removeButton = By.xpath("//button[text()='Remove']");
+    private By cartIconValue = By.className("shopping_cart_badge");
+
 
     // Methods
     public int getCartItemCount() {
@@ -43,5 +45,22 @@ public class CartPage {
         for (WebElement button : removeButtons) {
             button.click();
         }
+    }
+    // Method to get the value displayed on the cart icon
+    public String getCartIconValue() {
+        try {
+            WebElement cartBadgecount = wait.until(ExpectedConditions.visibilityOfElementLocated(cartIconValue));
+            return cartBadgecount.getText();
+        } catch (org.openqa.selenium.TimeoutException e) {
+            return "0"; // Return "0" if the cart badge is not visible
+        }
+    }
+    // Method to check if a product item is present in the cart by index (0-based)
+    public boolean isProductInCartByIndex(int index) {
+        java.util.List<WebElement> cartItems = driver.findElements(cartItem);
+        if (index >= 0 && index < cartItems.size()) {
+            return cartItems.get(index).isDisplayed();
+        }
+        return false;
     }
 }
