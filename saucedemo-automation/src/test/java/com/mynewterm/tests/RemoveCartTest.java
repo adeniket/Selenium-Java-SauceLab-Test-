@@ -26,15 +26,27 @@ public class RemoveCartTest extends BaseTest {
     //Test to verify that product item can be removed from the cart
     public void testRemoveProductFromCart() {
         // Add a product item to the cart
-        productPage.addItemToCartByIndex(0);
+        productPage.addItemToCartByIndex(1);
+        try {
+            Thread.sleep(1500);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+        }
         productPage.clickCartIcon();
+        try {
+            Thread.sleep(1500);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+        }
          // verify you are on cart page
-        //  String currentUrl = driver.getCurrentUrl();
-        //  Assert.assertEquals(currentUrl, "https://www.saucedemo.com/cart.html", "User should be redirected to the cart page after adding clicking cart icon.");
+          String currentUrl = driver.getCurrentUrl();
+          // test to log the current URL for debugging purposes
+          System.out.println("Current URL after clicking cart icon: " + currentUrl);
+          Assert.assertEquals(currentUrl, "https://www.saucedemo.com/cart.html", "User should be redirected to the cart page after adding clicking cart icon.");
          // Verify that the cart icon displays '1'
         // String cartIconValueBeforeRemove = cartPage.getCartIconValue();
-        // Assert.assertEquals(cartIconValueBeforeRemove, "1", "Cart icon should display '1' after adding a product item.");
-
+       // System.out.println("Cart icon value before remove: " + cartIconValueBeforeRemove);
+        //Assert.assertTrue(true, "Cart icon should display a value after adding a product item to the cart. Actual value: " + cartIconValueBeforeRemove);
         // // Remove the product item from the cart
         // productPage.removeFromCartByIndex(0);
 

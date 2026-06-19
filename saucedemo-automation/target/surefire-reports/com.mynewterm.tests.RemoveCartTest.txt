@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: com.mynewterm.tests.RemoveCartTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 6.31 s <<< FAILURE! - in com.mynewterm.tests.RemoveCartTest
+testRemoveProductFromCart(com.mynewterm.tests.RemoveCartTest)  Time elapsed: 1.366 s  <<< FAILURE!
+java.lang.AssertionError: User should be redirected to the cart page after adding clicking cart icon. expected [https://www.saucedemo.com/cart.html] but found [https://www.saucedemo.com/inventory.html]
+	at com.mynewterm.tests.RemoveCartTest.testRemoveProductFromCart(RemoveCartTest.java:35)
+

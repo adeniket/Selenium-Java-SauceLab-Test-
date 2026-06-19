@@ -3,27 +3,15 @@
 <suite thread-count="1" name="Failed suite [Surefire suite]" verbose="0">
   <test thread-count="1" name="Surefire test(failed)" verbose="0">
     <classes>
-      <class name="com.mynewterm.tests.HamburgerTest">
+      <class name="com.mynewterm.tests.RemoveCartTest">
         <methods>
           <include name="initializePage"/>
-          <include name="testHamburgerMenuClosesOnClickOutside"/>
-          <include name="loginBeforeTest"/>
-          <include name="testResetAppState"/>
+          <include name="testRemoveProductFromCart"/>
           <include name="tearDown"/>
+          <include name="loginBeforeTest"/>
           <include name="setUp"/>
         </methods>
-      </class> <!-- com.mynewterm.tests.HamburgerTest -->
-      <class name="com.mynewterm.tests.AddCartTest">
-        <methods>
-          <include name="loginBeforeTest"/>
-          <include name="testCartPageAccessAfterLogout"/>
-          <include name="tearDown"/>
-          <include name="testAddToCartButtonChangesToRemoveAndCartIconDisplaysValue"/>
-          <include name="testCartStateRetentionAfterLogoutAndLogin"/>
-          <include name="initializePage"/>
-          <include name="setUp"/>
-        </methods>
-      </class> <!-- com.mynewterm.tests.AddCartTest -->
+      </class> <!-- com.mynewterm.tests.RemoveCartTest -->
     </classes>
   </test> <!-- Surefire test(failed) -->
 </suite> <!-- Failed suite [Surefire suite] -->
