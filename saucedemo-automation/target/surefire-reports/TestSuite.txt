@@ -1,8 +1,36 @@
 -------------------------------------------------------------------------------
 Test set: TestSuite
 -------------------------------------------------------------------------------
-Tests run: 4, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 25.654 s <<< FAILURE! - in TestSuite
-testHamburgerMenuNavigation(com.mynewterm.tests.HamburgerTest)  Time elapsed: 10.408 s  <<< FAILURE!
-java.lang.AssertionError: All Items link should be visible in the hamburger menu. expected [true] but found [false]
-	at com.mynewterm.tests.HamburgerTest.testHamburgerMenuNavigation(HamburgerTest.java:35)
+Tests run: 11, Failures: 5, Errors: 0, Skipped: 0, Time elapsed: 87.082 s <<< FAILURE! - in TestSuite
+testAddToCartButtonChangesToRemoveAndCartIconDisplaysValue(com.mynewterm.tests.AddCartTest)  Time elapsed: 11.638 s  <<< FAILURE!
+java.lang.AssertionError: Cart icon should display '1' after adding a product item to the cart. expected [1] but found [0]
+	at com.mynewterm.tests.AddCartTest.testAddToCartButtonChangesToRemoveAndCartIconDisplaysValue(AddCartTest.java:34)
+
+testCartPageAccessAfterLogout(com.mynewterm.tests.AddCartTest)  Time elapsed: 11.53 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by By.className: bm-menu (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\adeni\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55380}, goog:processID: 24512, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55380/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c0f5c139390b70b76e75bfa7432c2cab
+	at com.mynewterm.tests.AddCartTest.testCartPageAccessAfterLogout(AddCartTest.java:48)
+
+testCartStateRetentionAfterLogoutAndLogin(com.mynewterm.tests.AddCartTest)  Time elapsed: 11.374 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by By.className: bm-menu (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\adeni\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63701}, goog:processID: 13692, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63701/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b0baa4267fdee3f70a5a38206f29590b
+	at com.mynewterm.tests.AddCartTest.testCartStateRetentionAfterLogoutAndLogin(AddCartTest.java:64)
+
+testHamburgerMenuClosesOnClickOutside(com.mynewterm.tests.HamburgerTest)  Time elapsed: 0.322 s  <<< FAILURE!
+java.lang.AssertionError: Hamburger menu should be closed after clicking outside. expected [false] but found [true]
+	at com.mynewterm.tests.HamburgerTest.testHamburgerMenuClosesOnClickOutside(HamburgerTest.java:57)
+
+testResetAppState(com.mynewterm.tests.HamburgerTest)  Time elapsed: 11.651 s  <<< FAILURE!
+java.lang.AssertionError: Expected 1 items in the cart. expected [1] but found [0]
+	at com.mynewterm.tests.HamburgerTest.testResetAppState(HamburgerTest.java:67)
 

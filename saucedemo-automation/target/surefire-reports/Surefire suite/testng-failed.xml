@@ -6,12 +6,24 @@
       <class name="com.mynewterm.tests.HamburgerTest">
         <methods>
           <include name="initializePage"/>
+          <include name="testHamburgerMenuClosesOnClickOutside"/>
           <include name="loginBeforeTest"/>
-          <include name="testHamburgerMenuNavigation"/>
+          <include name="testResetAppState"/>
           <include name="tearDown"/>
           <include name="setUp"/>
         </methods>
       </class> <!-- com.mynewterm.tests.HamburgerTest -->
+      <class name="com.mynewterm.tests.AddCartTest">
+        <methods>
+          <include name="loginBeforeTest"/>
+          <include name="testCartPageAccessAfterLogout"/>
+          <include name="tearDown"/>
+          <include name="testAddToCartButtonChangesToRemoveAndCartIconDisplaysValue"/>
+          <include name="testCartStateRetentionAfterLogoutAndLogin"/>
+          <include name="initializePage"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.mynewterm.tests.AddCartTest -->
     </classes>
   </test> <!-- Surefire test(failed) -->
 </suite> <!-- Failed suite [Surefire suite] -->

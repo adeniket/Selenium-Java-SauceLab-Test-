@@ -35,7 +35,7 @@ public class HamburgerTest  extends BaseTest {
         hamburgerPage.openHamburgerMenu();
 
         // Verify that the "All Items" link is visible
-        Assert.assertTrue(hamburgerPage.isAllItemsLinkVisible(), "All Items link should be visible in the hamburger menu.");    
+       Assert.assertTrue(hamburgerPage.isAllItemsLinkVisible(), "All Items link should be visible in the hamburger menu.");    
          // Verify that the "Reset App State" link is visible
          Assert.assertTrue(hamburgerPage.isResetAppStateLinkVisible(), "Reset App State link should be visible in the hamburger menu.");
          // Verify that the "About" link is visible
@@ -60,17 +60,20 @@ public class HamburgerTest  extends BaseTest {
     //Test to verify that ResetApp State link resets the application state
     public void testResetAppState() {
 
-        // Perform some actions that change the application state by adding one or two products to the cart (e.g., add items to the cart)
-        productPage.clickAddToCart();
-        
+        // Perform some actions that change the application state by adding one or two products to the cart.
+        productPage.addItemToCartByIndex(0); // Add the first product to the cart
+       // productPage.addItemToCartByIndex(3); // Add the second product to the cart
+        // Verify that the items are added to the cart
+      Assert.assertEquals(productPage.getCartItemCount(), 1, "Expected 1 items in the cart.");
+
         // Open the hamburger menu
         hamburgerPage.openHamburgerMenu();
 
         // Click the "Reset App State" link
         hamburgerPage.clickResetAppStateLink();
 
-        // Verify that the application state is reset 
-        Assert.assertTrue(hamburgerPage.isAppStateReset(), "Application state should be reset after clicking Reset App State link.");
+        // Verify that the application state is reset
+        Assert.assertEquals(productPage.getCartItemCount(), 0, "Expected 0 items in the cart after resetting app state.");
     }
 
 
@@ -88,13 +91,5 @@ public class HamburgerTest  extends BaseTest {
 
 
 
-    /**
-     * Helper method to perform login with valid credentials.
-     * Encapsulates credentials so they are not exposed in test code.
-     */
-    private void performValidLogin() {
-        loginPage.enterUsername("standard_user");
-        loginPage.enterPassword("secret_sauce");
-        loginPage.clickLoginButton();
-    }
+    
 }

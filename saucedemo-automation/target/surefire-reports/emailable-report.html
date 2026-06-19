@@ -9,16 +9,51 @@
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
 <tr><th colspan="8">Surefire suite</th></tr>
-<tr><td><a href="#t0">Surefire test</a></td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">24,928</td><td></td><td></td></tr>
+<tr><td><a href="#t0">Surefire test</a></td><td class="num">6</td><td class="num">0</td><td class="num">0</td><td class="num attn">5</td><td class="num">85,997</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Surefire suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Surefire test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">com.mynewterm.tests.HamburgerTest</td><td><a href="#m0">testHamburgerMenuNavigation</a></td><td rowspan="1">1781811777581</td><td rowspan="1">10402</td></tr><tr><th colspan="4">Surefire test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">com.mynewterm.tests.LoginTest</td><td><a href="#m1">userLogin</a></td><td rowspan="3">1781811790912</td><td rowspan="3">764</td></tr><tr class="passedeven"><td><a href="#m2">userLogin</a></td></tr><tr class="passedeven"><td><a href="#m3">userLogin</a></td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Surefire suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Surefire test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="3">com.mynewterm.tests.AddCartTest</td><td><a href="#m0">testAddToCartButtonChangesToRemoveAndCartIconDisplaysValue</a></td><td rowspan="1">1781827431554</td><td rowspan="1">11625</td></tr><tr class="failedeven"><td><a href="#m1">testCartPageAccessAfterLogout</a></td><td rowspan="1">1781827446922</td><td rowspan="1">11527</td></tr><tr class="failedeven"><td><a href="#m2">testCartStateRetentionAfterLogoutAndLogin</a></td><td rowspan="1">1781827461823</td><td rowspan="1">11374</td></tr><tr class="failedodd"><td rowspan="2">com.mynewterm.tests.HamburgerTest</td><td><a href="#m3">testHamburgerMenuClosesOnClickOutside</a></td><td rowspan="1">1781827476459</td><td rowspan="1">321</td></tr><tr class="failedodd"><td><a href="#m4">testResetAppState</a></td><td rowspan="1">1781827483271</td><td rowspan="1">11650</td></tr><tr><th colspan="4">Surefire test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.mynewterm.tests.HamburgerTest</td><td><a href="#m5">testHamburgerMenuNavigation</a></td><td rowspan="1">1781827479929</td><td rowspan="1">318</td></tr><tr class="passedodd"><td rowspan="3">com.mynewterm.tests.LoginTest</td><td><a href="#m6">userLogin</a></td><td rowspan="3">1781827504580</td><td rowspan="3">780</td></tr><tr class="passedodd"><td><a href="#m7">userLogin</a></td></tr><tr class="passedodd"><td><a href="#m8">userLogin</a></td></tr><tr class="passedeven"><td rowspan="2">com.mynewterm.tests.ProductTest</td><td><a href="#m9">testProductItemsDisplayedInAlphabeticalOrder</a></td><td rowspan="1">1781827508253</td><td rowspan="1">273</td></tr><tr class="passedeven"><td><a href="#m10">testProductItemsSortedBackToDefaultOrderOnRefresh</a></td><td rowspan="1">1781827511398</td><td rowspan="1">814</td></tr></tbody>
 </table>
-<h2>Surefire test</h2><h3 id="m0">com.mynewterm.tests.HamburgerTest#testHamburgerMenuNavigation</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: All Items link should be visible in the hamburger menu. expected [true] but found [false]
-	at com.mynewterm.tests.HamburgerTest.testHamburgerMenuNavigation(HamburgerTest.java:35)
+<h2>Surefire test</h2><h3 id="m0">com.mynewterm.tests.AddCartTest#testAddToCartButtonChangesToRemoveAndCartIconDisplaysValue</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Cart icon should display &apos;1&apos; after adding a product item to the cart. expected [1] but found [0]
+	at com.mynewterm.tests.AddCartTest.testAddToCartButtonChangesToRemoveAndCartIconDisplaysValue(AddCartTest.java:34)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 35 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.mynewterm.tests.AddCartTest#testCartPageAccessAfterLogout</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.className: bm-menu (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.21.0&apos;, revision: &apos;79ed462ef4&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;23.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\adeni\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55380}, goog:processID: 24512, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55380/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c0f5c139390b70b76e75bfa7432c2cab
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.mynewterm.pages.HamburgerPage.openHamburgerMenu(HamburgerPage.java:33)
+	at com.mynewterm.tests.AddCartTest.testCartPageAccessAfterLogout(AddCartTest.java:48)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.mynewterm.tests.AddCartTest#testCartStateRetentionAfterLogoutAndLogin</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.className: bm-menu (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.21.0&apos;, revision: &apos;79ed462ef4&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;23.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\adeni\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63701}, goog:processID: 13692, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63701/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b0baa4267fdee3f70a5a38206f29590b
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.mynewterm.pages.HamburgerPage.openHamburgerMenu(HamburgerPage.java:33)
+	at com.mynewterm.tests.AddCartTest.testCartStateRetentionAfterLogoutAndLogin(AddCartTest.java:64)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.mynewterm.tests.HamburgerTest#testHamburgerMenuClosesOnClickOutside</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Hamburger menu should be closed after clicking outside. expected [false] but found [true]
+	at com.mynewterm.tests.HamburgerTest.testHamburgerMenuClosesOnClickOutside(HamburgerTest.java:57)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 ... Removed 33 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">com.mynewterm.tests.LoginTest#userLogin</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>com.mynewterm.utils.LoginDataDto@3f672204</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m2">com.mynewterm.tests.LoginTest#userLogin</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>com.mynewterm.utils.LoginDataDto@78b41097</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m3">com.mynewterm.tests.LoginTest#userLogin</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>com.mynewterm.utils.LoginDataDto@2c2db130</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.mynewterm.tests.HamburgerTest#testResetAppState</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Expected 1 items in the cart. expected [1] but found [0]
+	at com.mynewterm.tests.HamburgerTest.testResetAppState(HamburgerTest.java:67)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 36 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.mynewterm.tests.HamburgerTest#testHamburgerMenuNavigation</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.mynewterm.tests.LoginTest#userLogin</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>com.mynewterm.utils.LoginDataDto@15986dd5</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.mynewterm.tests.LoginTest#userLogin</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>com.mynewterm.utils.LoginDataDto@678a9516</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.mynewterm.tests.LoginTest#userLogin</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>com.mynewterm.utils.LoginDataDto@5bf9ea6b</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.mynewterm.tests.ProductTest#testProductItemsDisplayedInAlphabeticalOrder</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.mynewterm.tests.ProductTest#testProductItemsSortedBackToDefaultOrderOnRefresh</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>

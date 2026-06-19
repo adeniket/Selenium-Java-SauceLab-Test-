@@ -35,6 +35,7 @@ public class HamburgerPage {
     }
     public void clickLogoutLink() {
         WebElement logoutBtn = wait.until(ExpectedConditions.elementToBeClickable(logoutLink));
+        wait.until(ExpectedConditions.elementToBeClickable(logoutBtn));
         logoutBtn.click();
     }
     public boolean isAllItemsLinkVisible() {
@@ -75,6 +76,7 @@ public class HamburgerPage {
     }
     public void clickResetAppStateLink() {
         WebElement resetAppStateBtn = wait.until(ExpectedConditions.elementToBeClickable(resetAppStateLink));
+        
         resetAppStateBtn.click();
     }
     
